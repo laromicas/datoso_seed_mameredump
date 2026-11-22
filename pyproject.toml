@@ -36,3 +36,6 @@ include-package-data = true
 
 [tool.setuptools.dynamic]
 version = {attr = "datoso_seed_mameredump.__version__"}
+
+[tool.datoso-dev]
+skip = true  # work in progress, exclude from releases

@@ -8,8 +8,7 @@ from pathlib import Path
 from dateutil import tz
 from datoso.configuration import logger
 from datoso.configuration.folder_helper import Folders
-from datoso.helpers import show_progress
-from datoso.helpers.download import downloader
+from datoso.helpers.download import DownloadProgress, downloader
 
 from datoso_seed_mameredump import __prefix__
 
@@ -30,7 +29,8 @@ class MAMERedumpFetcher:
     def download(self) -> None:
         """Download DAT files."""
         logger.info(f'Downloading {self.url} to {self.folders.download}\n')
-        downloader(url=self.url, destination=self.folders.download / 'mameredump.zip', reporthook=show_progress)
+        with DownloadProgress() as progress:
+            downloader(url=self.url, destination=self.folders.download / 'mameredump.zip', progress=progress)
         logger.info(f'Extracting dats from {self.folders.download}\n')
 
     def extract_dats(self) -> None:

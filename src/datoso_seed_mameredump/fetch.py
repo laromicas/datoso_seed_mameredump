@@ -85,7 +85,6 @@ def fetch() -> None:
     folder_helper.clean_dats()
     folder_helper.create_all()
 
-    print()
     fetcher = MAMERedumpFetcher(url=url, folders=folder_helper)
 
     fetcher.download()

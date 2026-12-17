@@ -1,46 +1,32 @@
-![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png)
+![Datoso](https://github.com/laromicas/datoso/blob/master/bearlogo.png?raw=true)
 
-# Datoso Seed Mameredump
+# Datoso Seed MAME Redump
 
-Datoso is a WIP Python command line tool to download and organize your Dat Roms.
-As today the tool supports dat-omatic, redump, and translated-english dats.
-It merges all the dats in a tree folder structure thought to use with Emulators rather than dats.
-The dat file format must be compatible with [ROMVault](https://www.romvault.com/).
+[Datoso](https://github.com/laromicas/datoso) is a Python command line tool that downloads DAT files and organizes
+them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
+This seed adds the [MAME Redump](https://github.com/MetalSlug/MAMERedump) DATs.
 
-Datoso base is a scaffold for new plugins for datoso.
+> **Work in progress:** not released on PyPI and not usable yet. `--fetch` downloads and sorts the files but exits
+> early, and `--process` finds nothing to process.
+
+## What it fetches
+
+MAME Redump merges Redump, MAME software lists and TOSEC into space-saving formats: CHD for disc images, NKit2-RVZ
+for GameCube and Wii. The seed downloads the repository and sorts its DATs into `missing`, `redump`, `GDI`,
+`additional_redump` and `software_list`.
 
 ## Installation
 
-Datoso requires python 3.11+.
+Requires Python 3.11+. Not on PyPI yet; install it from a local clone:
 
-Use pip (recommended to use a virtual environment):
-
-``` bash
-# Install datoso base (doesn't do much without real plugins)
-pip install datoso_seed_mameredump
-
+```bash
+pip install -e ./datoso_seed_mameredump
 ```
-
-## Usage
-
-Check [Datoso](https://github.com/laromicas/datoso) for usage.
-
-
-## Developing a seed
-
-Clone this repository and execute init.sh
-``` bash
-$ git clone https://github.com/laromicas/datoso_seed_mameredump
-
-$ cd datoso_seed_mameredump
-$ ./init.sh [new_name]   #e.g. ./init.sh newnointro
-
-```
-This creates a new folder with the name `datoso_seed_newnointro` with a scaffold to begin.
 
 ## TODO
 
--   Tests
+- Finish fetch (it ends with `exit()`), add one pipeline per folder, naming and a real rule.
+- Tests
 
 ## Contributing
 

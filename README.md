@@ -15,10 +15,10 @@ The DATs in the folder `MAME Redump` of the repository. Pick the sets with `-do/
 
 | Set | DATs | Place |
 |---|---|---|
-| `rvz` (default) | GameCube and Wii, NKit2-RVZ (zstd-19-128k) | `<system>/NKit RVZ/` |
+| `rvz` | GameCube and Wii, NKit2-RVZ (zstd-19-128k) | `<system>/NKit RVZ/` |
 | `chd` | the other discs of Redump (79 DATs), CHD | `<system>/CHD/` |
 
-`all` takes both. A set that is not chosen is not downloaded or processed; its old DATs stay.
+`all` (default) takes both. A set that is not chosen is not downloaded or processed; its old DATs stay.
 The folders `MAME`, `Tosec`, `Missing` and `Parent Clone` of the repository are not used.
 
 ## Installation
@@ -33,8 +33,8 @@ pip install -e ./datoso_seed_mameredump
 
 ```bash
 datoso mameredump --fetch --process   # or -f -p
-datoso mameredump -f -p -do all       # both sets, for this run
-datoso config --set MAMEREDUMP.download all   # always
+datoso mameredump -f -p -do rvz       # one set, for this run
+datoso config --set MAMEREDUMP.download rvz   # always
 ```
 
 ## Contributing

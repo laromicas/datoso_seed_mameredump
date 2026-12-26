@@ -25,7 +25,7 @@ def test_golden(update_golden):
     assert golden(SEED, TESTS / 'golden', update=update_golden) == []
 
 
-@pytest.mark.parametrize(('download', 'placed'), [(None, RVZ), ('rvz', RVZ), ('CHD', CHD), ('rvz,chd', RVZ + CHD),
+@pytest.mark.parametrize(('download', 'placed'), [(None, RVZ + CHD), ('rvz', RVZ), ('CHD', CHD), ('rvz,chd', RVZ + CHD),
                                                   ('all', RVZ + CHD)])
 def test_run(tmp_path, download, placed):
     run = run_offline(SEED, FETCH, tmp_path, {('MAMEREDUMP', 'download'): download} if download else None)
@@ -36,7 +36,7 @@ def test_run(tmp_path, download, placed):
 
 def test_a_set_that_is_not_chosen_any_more_is_left_alone(tmp_path):
     run_offline(SEED, FETCH, tmp_path, {('MAMEREDUMP', 'download'): 'all'})
-    run = run_offline(SEED, FETCH, tmp_path)
+    run = run_offline(SEED, FETCH, tmp_path, {('MAMEREDUMP', 'download'): 'rvz'})
     assert run.placed == RVZ + CHD
 
 
@@ -58,7 +58,7 @@ def test_a_failure_keeps_the_dats(tmp_path, change):
         (site / 'responses.json').write_text(json.dumps(data))
     second = run_offline(SEED, site, tmp_path)
     assert second.fetched.result == ('failed' if change == 'no DATs' else 'partial')
-    assert second.placed == first.placed == RVZ
+    assert second.placed == first.placed == RVZ + CHD
 
 
 def test_a_name_with_no_system():

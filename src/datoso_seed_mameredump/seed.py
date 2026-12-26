@@ -26,7 +26,7 @@ REPOSITORY = 'https://github.com/MetalSlug/MAMERedump'
 LISTING = 'https://api.github.com/repos/MetalSlug/MAMERedump/contents/MAME%20Redump'
 RVZ, CHD, ALL = 'rvz', 'chd', 'all'
 FOLDERS = {RVZ: 'NKit RVZ', CHD: 'CHD'}  # set: its folder in each system
-DEFAULT = RVZ
+DEFAULT = ALL
 IS_RVZ = r'^Nintendo - (GameCube|Wii)\b'
 GROUP = re.compile(r'\s*\(([^)]*)\)')
 

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Nintendo - GameCube</name>
+		<description>MAME Redump - Nintendo - GameCube - Datfile (2022) (2026-11-26 15-21-22)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="007 - Agent im Kreuzfeuer (Germany)" id="4803">
+		<category>Games</category>
+		<description>007: Agent im Kreuzfeuer (Germany)</description>
+		<rom name="007 - Agent im Kreuzfeuer (Germany).rvz" size="1152094516" crc="72e4c806" sha1="d82403254c031f43469ef0262b4b1531eed701d0" />
+	</game>
+	<game name="007 - Agent Under Fire (Europe)" id="15473">
+		<category>Games</category>
+		<description>007: Agent Under Fire (Europe)</description>
+		<rom name="007 - Agent Under Fire (Europe).rvz" size="1158389088" crc="e726186a" sha1="ec5861bdc0cc8f7a353658a617718284897b8ff2" />
+	</game>
+</datafile>

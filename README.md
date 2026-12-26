@@ -6,27 +6,34 @@
 them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
 This seed adds the [MAME Redump](https://github.com/MetalSlug/MAMERedump) DATs.
 
-> **Work in progress:** not released on PyPI and not usable yet. `--fetch` downloads and sorts the files but exits
-> early, and `--process` finds nothing to process.
-
 ## What it fetches
 
-MAME Redump merges Redump, MAME software lists and TOSEC into space-saving formats: CHD for disc images, NKit2-RVZ
-for GameCube and Wii. The seed downloads the repository and sorts its DATs into `missing`, `redump`, `GDI`,
-`additional_redump` and `software_list`.
+The DATs in the folder `MAME Redump` of the repository. Pick the sets with `-do/--download` (config
+`MAMEREDUMP.download`):
+
+| Set | DATs | Place |
+|---|---|---|
+| `rvz` | GameCube and Wii, NKit2-RVZ (zstd-19-128k) | `<system>/NKit RVZ/` |
+| `chd` | the other discs of Redump (79 DATs), CHD | `<system>/CHD/` |
+
+`all` (default) takes both. A set that is not chosen is not downloaded or processed; its old DATs stay.
+The folders `MAME`, `Tosec`, `Missing` and `Parent Clone` of the repository are not used.
 
 ## Installation
 
-Requires Python 3.11+. Not on PyPI yet; install it from a local clone:
+Requires Python 3.11+ and datoso 2.0.0b8 or newer. Use pip (a virtual environment is recommended):
 
 ```bash
-pip install -e ./datoso_seed_mameredump
+pip install datoso-seed-mameredump
 ```
 
-## TODO
+## Usage
 
-- Finish fetch (it ends with `exit()`), add one pipeline per folder, naming and a real rule.
-- Tests
+```bash
+datoso mameredump --fetch --process   # or -f -p
+datoso mameredump -f -p -do rvz       # one set, for this run
+datoso config --set MAMEREDUMP.download rvz   # always
+```
 
 ## Contributing
 

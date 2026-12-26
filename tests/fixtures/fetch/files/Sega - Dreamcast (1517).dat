@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Sega - Dreamcast</name>
+		<description>MAME Redump - Sega - Dreamcast - Datfile (1521) (2026-11-27 00-51-22)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<machine name="09 Chairs (Japan)" id="70112">
+		<category>Multimedia</category>
+		<description>09 Chairs (Japan)</description>
+		<disk name="09 Chairs (Japan).chd" sha1="b41ac2e38b84ada109c56967ccd8ad24b4bc7c64" />
+	</machine>
+	<machine name="18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es)" id="24418">
+		<category>Games</category>
+		<description>18 Wheeler: American Pro Trucker (Europe) (En,Fr,De,Es)</description>
+		<year>2001</year>
+		<manufacturer>Sega</manufacturer>
+		<disk name="18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es).chd" sha1="d7522c58505780b3bc22c6d5d7b16ad587e3a72e" />
+	</machine>
+</datafile>

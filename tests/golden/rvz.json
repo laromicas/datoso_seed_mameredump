@@ -1,0 +1,69 @@
+{
+ "source": "rvz",
+ "generated": {
+  "datoso": "2.0.0b8",
+  "date": "2026-12-25",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "Nintendo - GameCube (2022).dat",
+   "kind": "file",
+   "header": {
+    "name": "Nintendo - GameCube",
+    "description": "MAME Redump - Nintendo - GameCube - Datfile (2022) (2026-11-26 15-21-22)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Nintendo - GameCube",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Nintendo/GameCube/NKit RVZ",
+    "target": "Consoles/Nintendo/GameCube/NKit RVZ/Nintendo - GameCube (2022).dat"
+   }
+  },
+  {
+   "file": "Nintendo - Wii (3781).dat",
+   "kind": "file",
+   "header": {
+    "name": "Nintendo - Wii",
+    "description": "MAME Redump - Nintendo - Wii - Datfile (3782) (2026-11-26 08-59-10)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Nintendo - Wii",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Nintendo/Wii/NKit RVZ",
+    "target": "Consoles/Nintendo/Wii/NKit RVZ/Nintendo - Wii (3781).dat"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1455 @@
+{
+ "source": "chd",
+ "generated": {
+  "datoso": "2.0.0b8",
+  "date": "2026-12-25",
+  "settings": {
+   "GENERAL": {
+    "UnionCharacter": "-",
+    "Overwrite": "false"
+   },
+   "PREFIXES": {
+    "Arcade": "Arcade",
+    "Audio": "Other/Audio",
+    "Book": "Other/Book",
+    "Calculator": "Other/Calculator",
+    "Computer": "Computer",
+    "Console": "Consoles",
+    "Handheld": "Consoles",
+    "PDA": "Mobile",
+    "Phone": "Mobile",
+    "Source Code": "Other/Source Code",
+    "Video": "Other/Video",
+    "Mobile": "Mobile",
+    "Manuals": "Other/Manuals",
+    "BIOS Images": "Other/BIOS Images",
+    "Web": "Web",
+    "Flash": "Web"
+   }
+  }
+ },
+ "dats": [
+  {
+   "file": "3DO Interactive Multiplayer (669).dat",
+   "kind": "file",
+   "header": {
+    "name": "3DO Interactive Multiplayer",
+    "description": "MAME Redump - 3DO Interactive Multiplayer - Datfile (669) (2026-11-25 23-19-10)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "3DO Interactive Multiplayer",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Panasonic/3DO Interactive Multiplayer/CHD",
+    "target": "Consoles/Panasonic/3DO Interactive Multiplayer/CHD/3DO Interactive Multiplayer (669).dat"
+   }
+  },
+  {
+   "file": "Acorn - Archimedes & Risc PC (79).dat",
+   "kind": "file",
+   "header": {
+    "name": "Acorn - Archimedes & Risc PC",
+    "description": "MAME Redump - Acorn - Archimedes & Risc PC - Datfile (79) (2026-11-15 13-52-22)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Acorn - Archimedes & Risc PC",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/Acorn/Archimedes & Risc PC/CHD",
+    "target": "Computer/Acorn/Archimedes & Risc PC/CHD/Acorn - Archimedes & Risc PC (79).dat"
+   }
+  },
+  {
+   "file": "Apple - Macintosh (1346).dat",
+   "kind": "file",
+   "header": {
+    "name": "Apple - Macintosh",
+    "description": "MAME Redump - Apple - Macintosh - Datfile (1536) (2026-11-26 01-29-35)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Apple - Macintosh",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/Apple/Macintosh/CHD",
+    "target": "Computer/Apple/Macintosh/CHD/Apple - Macintosh (1346).dat"
+   }
+  },
+  {
+   "file": "Apple - Pippin (34).dat",
+   "kind": "file",
+   "header": {
+    "name": "Apple - Pippin",
+    "description": "MAME Redump - Apple - Pippin - Datfile (34) (2026-11-26 14-51-46)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Apple - Pippin",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Apple-Bandai/Pippin/CHD",
+    "target": "Consoles/Apple-Bandai/Pippin/CHD/Apple - Pippin (34).dat"
+   }
+  },
+  {
+   "file": "Arcade - American Laser Games - 3DO-based Arcade (4).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - American Laser Games - 3DO-based Arcade",
+    "description": "MAME Redump - Arcade - American Laser Games - 3DO-based Arcade - Datfile (4) (2026-10-23 10-16-23)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - American Laser Games - 3DO-based Arcade",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/American Laser Games/3DO-based Arcade/CHD",
+    "target": "Arcade/American Laser Games/3DO-based Arcade/CHD/Arcade - American Laser Games - 3DO-based Arcade (4).dat"
+   }
+  },
+  {
+   "file": "Arcade - Capcom - Play System III (3).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Capcom - Play System III",
+    "description": "MAME Redump - Arcade - Capcom - Play System III - Datfile (3) (2026-10-23 10-16-42)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Capcom - Play System III",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Capcom/Play System III/CHD",
+    "target": "Arcade/Capcom/Play System III/CHD/Arcade - Capcom - Play System III (3).dat"
+   }
+  },
+  {
+   "file": "Arcade - Funworld - Photo Play (17).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Funworld - Photo Play",
+    "description": "MAME Redump - Arcade - Funworld - Photo Play - Datfile (17) (2026-10-23 10-16-49)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Funworld - Photo Play",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Funworld/Photo Play/CHD",
+    "target": "Arcade/Funworld/Photo Play/CHD/Arcade - Funworld - Photo Play (17).dat"
+   }
+  },
+  {
+   "file": "Arcade - Incredible Technologies - Eagle (7).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Incredible Technologies - Eagle",
+    "description": "MAME Redump - Arcade - Incredible Technologies - Eagle - Datfile (7) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Incredible Technologies - Eagle",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Incredible Technologies/Eagle/CHD",
+    "target": "Arcade/Incredible Technologies/Eagle/CHD/Arcade - Incredible Technologies - Eagle (7).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - FireBeat (10).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Konami - FireBeat",
+    "description": "MAME Redump - Arcade - Konami - FireBeat - Datfile (10) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Konami - FireBeat",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Konami/FireBeat/CHD",
+    "target": "Arcade/Konami/FireBeat/CHD/Arcade - Konami - FireBeat (10).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - M2 (10).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Konami - M2",
+    "description": "MAME Redump - Arcade - Konami - M2 - Datfile (10) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Konami - M2",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Konami/M2/CHD",
+    "target": "Arcade/Konami/M2/CHD/Arcade - Konami - M2 (10).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - Python 2 (4).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Konami - Python 2",
+    "description": "MAME Redump - Arcade - Konami - Python 2 - Datfile (4) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Konami - Python 2",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Konami/Python 2/CHD",
+    "target": "Arcade/Konami/Python 2/CHD/Arcade - Konami - Python 2 (4).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - System 573 (44).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Konami - System 573",
+    "description": "MAME Redump - Arcade - Konami - System 573 - Datfile (44) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Konami - System 573",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Konami/System 573/CHD",
+    "target": "Arcade/Konami/System 573/CHD/Arcade - Konami - System 573 (44).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - System GV (2).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Konami - System GV",
+    "description": "MAME Redump - Arcade - Konami - System GV - Datfile (3) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Konami - System GV",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Konami/System GV/CHD",
+    "target": "Arcade/Konami/System GV/CHD/Arcade - Konami - System GV (2).dat"
+   }
+  },
+  {
+   "file": "Arcade - Konami - e-Amusement (27).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Konami - e-Amusement",
+    "description": "MAME Redump - Arcade - Konami - e-Amusement - Datfile (49) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Konami - e-Amusement",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Konami/e-Amusement/CHD",
+    "target": "Arcade/Konami/e-Amusement/CHD/Arcade - Konami - e-Amusement (27).dat"
+   }
+  },
+  {
+   "file": "Arcade - Merit Industries - Megatouch ION (2).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Merit Industries - Megatouch ION",
+    "description": "MAME Redump - Arcade - Merit Industries - Megatouch ION - Datfile (2) (2026-10-23 10-16-54)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Merit Industries - Megatouch ION",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Merit Industries/Megatouch ION/CHD",
+    "target": "Arcade/Merit Industries/Megatouch ION/CHD/Arcade - Merit Industries - Megatouch ION (2).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - Sega - Nintendo - Triforce (22).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Namco - Sega - Nintendo - Triforce",
+    "description": "MAME Redump - Arcade - Namco - Sega - Nintendo - Triforce - Datfile (22) (2026-11-20 10-38-34)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Namco - Sega - Nintendo - Triforce",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Namco-Sega-Nintendo/Triforce/CHD",
+    "target": "Arcade/Namco-Sega-Nintendo/Triforce/CHD/Arcade - Namco - Sega - Nintendo - Triforce (22).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - System 22 (1).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Namco - System 22",
+    "description": "MAME Redump - Arcade - Namco - System 22 - Datfile (1) (2026-10-23 10-16-55)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Namco - System 22",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Namco/System 22/CHD",
+    "target": "Arcade/Namco/System 22/CHD/Arcade - Namco - System 22 (1).dat"
+   }
+  },
+  {
+   "file": "Arcade - Namco - System 246 (11).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Namco - System 246",
+    "description": "MAME Redump - Arcade - Namco - System 246 - Datfile (11) (2026-10-23 10-16-55)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Namco - System 246",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Namco/System 246/CHD",
+    "target": "Arcade/Namco/System 246/CHD/Arcade - Namco - System 246 (11).dat"
+   }
+  },
+  {
+   "file": "Arcade - New Jatre - CD-i based Arcade (5).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - New Jatre - CD-i based Arcade",
+    "description": "MAME Redump - Arcade - New Jatre - CD-i based Arcade - Datfile (5) (2026-10-23 10-16-55)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - New Jatre - CD-i based Arcade",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/New Jatre/CD-i based Arcade/CHD",
+    "target": "Arcade/New Jatre/CD-i based Arcade/CHD/Arcade - New Jatre - CD-i based Arcade (5).dat"
+   }
+  },
+  {
+   "file": "Arcade - PC-based Arcade (21).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - PC-based Arcade",
+    "description": "MAME Redump - Arcade - PC-based Arcade - Datfile (21) (2026-10-23 10-18-16)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - PC-based Arcade",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/PC-based Arcade/CHD",
+    "target": "Arcade/PC-based Arcade/CHD/Arcade - PC-based Arcade (21).dat"
+   }
+  },
+  {
+   "file": "Arcade - Purikura (4).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Purikura",
+    "description": "MAME Redump - Arcade - Purikura - Datfile (19) (2026-11-22 20-08-54)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Purikura",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Purikura/CHD",
+    "target": "Arcade/Purikura/CHD/Arcade - Purikura (4).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - ALLS (14).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - ALLS",
+    "description": "MAME Redump - Arcade - Sega - ALLS - Datfile (34) (2026-11-01 15-58-06)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - ALLS",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Alls/CHD",
+    "target": "Arcade/Sega/Alls/CHD/Arcade - Sega - ALLS (14).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Chihiro (17).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Chihiro",
+    "description": "MAME Redump - Arcade - Sega - Chihiro - Datfile (19) (2026-10-23 10-16-41)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Chihiro",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Chihiro/CHD",
+    "target": "Arcade/Sega/Chihiro/CHD/Arcade - Sega - Chihiro (17).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Lindbergh (69).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Lindbergh",
+    "description": "MAME Redump - Arcade - Sega - Lindbergh - Datfile (71) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Lindbergh",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Lindbergh/CHD",
+    "target": "Arcade/Sega/Lindbergh/CHD/Arcade - Sega - Lindbergh (69).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Naomi (34).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Naomi",
+    "description": "MAME Redump - Arcade - Sega - Naomi - Datfile (52) (2026-11-25 04-39-10)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Naomi",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Naomi/CHD",
+    "target": "Arcade/Sega/Naomi/CHD/Arcade - Sega - Naomi (34).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Naomi 2 (13).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Naomi 2",
+    "description": "MAME Redump - Arcade - Sega - Naomi 2 - Datfile (13) (2026-10-29 19-28-06)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Naomi 2",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Naomi 2/CHD",
+    "target": "Arcade/Sega/Naomi 2/CHD/Arcade - Sega - Naomi 2 (13).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Naomi Satellite Terminal PC (6).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Naomi Satellite Terminal PC",
+    "description": "MAME Redump - Arcade - Sega - Naomi Satellite Terminal PC - Datfile (6) (2026-10-23 10-16-54)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Naomi Satellite Terminal PC",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Naomi Satellite Terminal PC/CHD",
+    "target": "Arcade/Sega/Naomi Satellite Terminal PC/CHD/Arcade - Sega - Naomi Satellite Terminal PC (6).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu (9).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Nu",
+    "description": "MAME Redump - Arcade - Sega - Nu - Datfile (35) (2026-11-16 00-13-57)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Nu",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Nu/CHD",
+    "target": "Arcade/Sega/Nu/CHD/Arcade - Sega - Nu (9).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu 1.1 (9).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Nu 1.1",
+    "description": "MAME Redump - Arcade - Sega - Nu 1.1 - Datfile (11) (2026-10-23 10-16-55)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Nu 1.1",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Nu 1.1/CHD",
+    "target": "Arcade/Sega/Nu 1.1/CHD/Arcade - Sega - Nu 1.1 (9).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu 2 (14).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Nu 2",
+    "description": "MAME Redump - Arcade - Sega - Nu 2 - Datfile (24) (2026-11-15 19-03-57)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Nu 2",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Nu 2/CHD",
+    "target": "Arcade/Sega/Nu 2/CHD/Arcade - Sega - Nu 2 (14).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - Nu SX (1).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - Nu SX",
+    "description": "MAME Redump - Arcade - Sega - Nu SX - Datfile (1) (2026-10-23 10-16-55)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - Nu SX",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/Nu SX/CHD",
+    "target": "Arcade/Sega/Nu SX/CHD/Arcade - Sega - Nu SX (1).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - RingEdge (28).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - RingEdge",
+    "description": "MAME Redump - Arcade - Sega - RingEdge - Datfile (55) (2026-10-26 14-12-50)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - RingEdge",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/RingEdge/CHD",
+    "target": "Arcade/Sega/RingEdge/CHD/Arcade - Sega - RingEdge (28).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - RingEdge 2 (36).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - RingEdge 2",
+    "description": "MAME Redump - Arcade - Sega - RingEdge 2 - Datfile (45) (2026-11-16 00-13-57)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - RingEdge 2",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/RingEdge 2/CHD",
+    "target": "Arcade/Sega/RingEdge 2/CHD/Arcade - Sega - RingEdge 2 (36).dat"
+   }
+  },
+  {
+   "file": "Arcade - Sega - RingWide (6).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Sega - RingWide",
+    "description": "MAME Redump - Arcade - Sega - RingWide - Datfile (9) (2026-10-23 10-18-56)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Sega - RingWide",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Sega/RingWide/CHD",
+    "target": "Arcade/Sega/RingWide/CHD/Arcade - Sega - RingWide (6).dat"
+   }
+  },
+  {
+   "file": "Arcade - Seibu - CATS E-Touch (1).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - Seibu - CATS E-Touch",
+    "description": "MAME Redump - Arcade - Seibu - CATS E-Touch - Datfile (1) (2026-10-23 10-16-37)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - Seibu - CATS E-Touch",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/Seibu/CATS E-Touch/CHD",
+    "target": "Arcade/Seibu/CATS E-Touch/CHD/Arcade - Seibu - CATS E-Touch (1).dat"
+   }
+  },
+  {
+   "file": "Arcade - TAB-Austria - Quizard (10).dat",
+   "kind": "file",
+   "header": {
+    "name": "Arcade - TAB-Austria - Quizard",
+    "description": "MAME Redump - Arcade - TAB-Austria - Quizard - Datfile (10) (2026-10-23 10-18-56)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Arcade - TAB-Austria - Quizard",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Arcade/TAB-Austria/Quizard/CHD",
+    "target": "Arcade/TAB-Austria/Quizard/CHD/Arcade - TAB-Austria - Quizard (10).dat"
+   }
+  },
+  {
+   "file": "Atari - Jaguar CD Interactive Multimedia System (35).dat",
+   "kind": "file",
+   "header": {
+    "name": "Atari - Jaguar CD Interactive Multimedia System",
+    "description": "MAME Redump - Atari - Jaguar CD Interactive Multimedia System - Datfile (40) (2026-10-23 10-16-24)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Atari - Jaguar CD Interactive Multimedia System",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Atari/Jaguar CD/CHD",
+    "target": "Consoles/Atari/Jaguar CD/CHD/Atari - Jaguar CD Interactive Multimedia System (35).dat"
+   }
+  },
+  {
+   "file": "Audio CD (6826).dat",
+   "kind": "file",
+   "header": {
+    "name": "Audio CD",
+    "description": "MAME Redump - Audio CD - Datfile (7732) (2026-11-27 02-21-22)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Audio CD",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Audio/Audio CD/CHD",
+    "target": "Other/Audio/Audio CD/CHD/Audio CD (6826).dat"
+   }
+  },
+  {
+   "file": "Bandai - Playdia Quick Interactive System (37).dat",
+   "kind": "file",
+   "header": {
+    "name": "Bandai - Playdia Quick Interactive System",
+    "description": "MAME Redump - Bandai - Playdia Quick Interactive System - Datfile (38) (2026-10-23 10-18-56)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Bandai - Playdia Quick Interactive System",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Bandai/Playdia Quick Interactive System/CHD",
+    "target": "Consoles/Bandai/Playdia Quick Interactive System/CHD/Bandai - Playdia Quick Interactive System (37).dat"
+   }
+  },
+  {
+   "file": "Commodore - Amiga CD (605).dat",
+   "kind": "file",
+   "header": {
+    "name": "Commodore - Amiga CD",
+    "description": "MAME Redump - Commodore - Amiga CD - Datfile (605) (2026-11-24 05-41-48)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Commodore - Amiga CD",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/Commodore/Amiga CD/CHD",
+    "target": "Computer/Commodore/Amiga CD/CHD/Commodore - Amiga CD (605).dat"
+   }
+  },
+  {
+   "file": "Commodore - Amiga CD32 (208).dat",
+   "kind": "file",
+   "header": {
+    "name": "Commodore - Amiga CD32",
+    "description": "MAME Redump - Commodore - Amiga CD32 - Datfile (208) (2026-10-23 10-16-37)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Commodore - Amiga CD32",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/Commodore/Amiga CD32/CHD",
+    "target": "Computer/Commodore/Amiga CD32/CHD/Commodore - Amiga CD32 (208).dat"
+   }
+  },
+  {
+   "file": "Commodore - Amiga CDTV (65).dat",
+   "kind": "file",
+   "header": {
+    "name": "Commodore - Amiga CDTV",
+    "description": "MAME Redump - Commodore - Amiga CDTV - Datfile (65) (2026-10-23 10-16-41)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Commodore - Amiga CDTV",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/Commodore/Amiga CDTV/CHD",
+    "target": "Computer/Commodore/Amiga CDTV/CHD/Commodore - Amiga CDTV (65).dat"
+   }
+  },
+  {
+   "file": "Datel - PlayStation Cheat Device Updates (34).dat",
+   "kind": "file",
+   "header": {
+    "name": "Datel - PlayStation Cheat Device Updates",
+    "description": "MAME Redump - Datel - PlayStation Cheat Device Updates - Datfile (34) (2026-10-23 10-18-55)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Datel - PlayStation Cheat Device Updates",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sony/PlayStation/CHD/Datel - PlayStation Cheat Device Updates",
+    "target": "Consoles/Sony/PlayStation/CHD/Datel - PlayStation Cheat Device Updates/Datel - PlayStation Cheat Device Updates (34).dat"
+   }
+  },
+  {
+   "file": "Fujitsu - FM Towns series (947).dat",
+   "kind": "file",
+   "header": {
+    "name": "Fujitsu - FM Towns series",
+    "description": "MAME Redump - Fujitsu - FM Towns series - Datfile (949) (2026-11-15 20-43-57)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Fujitsu - FM Towns series",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/Fujitsu/FM-Towns/CHD",
+    "target": "Computer/Fujitsu/FM-Towns/CHD/Fujitsu - FM Towns series (947).dat"
+   }
+  },
+  {
+   "file": "Handheld - Cybiko (2).dat",
+   "kind": "file",
+   "header": {
+    "name": "Handheld - Cybiko",
+    "description": "MAME Redump - Handheld - Cybiko - Datfile (2) (2026-11-20 10-38-33)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Handheld - Cybiko",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Mobile/Cybiko/Cybiko/CHD",
+    "target": "Mobile/Cybiko/Cybiko/CHD/Handheld - Cybiko (2).dat"
+   }
+  },
+  {
+   "file": "Handheld - Mattel - Fisher-Price iXL (26).dat",
+   "kind": "file",
+   "header": {
+    "name": "Handheld - Mattel - Fisher-Price iXL",
+    "description": "MAME Redump - Handheld - Mattel - Fisher-Price iXL - Datfile (26) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Handheld - Mattel - Fisher-Price iXL",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Mattel/Fisher-Price iXL/CHD",
+    "target": "Consoles/Mattel/Fisher-Price iXL/CHD/Handheld - Mattel - Fisher-Price iXL (26).dat"
+   }
+  },
+  {
+   "file": "Handheld - Microsoft - Pocket PC (80).dat",
+   "kind": "file",
+   "header": {
+    "name": "Handheld - Microsoft - Pocket PC",
+    "description": "MAME Redump - Handheld - Microsoft - Pocket PC - Datfile (82) (2026-11-24 01-10-58)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Handheld - Microsoft - Pocket PC",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Mobile/Microsoft/Pocket PC/CHD",
+    "target": "Mobile/Microsoft/Pocket PC/CHD/Handheld - Microsoft - Pocket PC (80).dat"
+   }
+  },
+  {
+   "file": "Handheld - Palm OS (159).dat",
+   "kind": "file",
+   "header": {
+    "name": "Handheld - Palm OS",
+    "description": "MAME Redump - Handheld - Palm OS - Datfile (162) (2026-11-15 13-52-29)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Handheld - Palm OS",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Mobile/Palm/Palm OS/CHD",
+    "target": "Mobile/Palm/Palm OS/CHD/Handheld - Palm OS (159).dat"
+   }
+  },
+  {
+   "file": "Handheld - Psion (1).dat",
+   "kind": "file",
+   "header": {
+    "name": "Handheld - Psion",
+    "description": "MAME Redump - Handheld - Psion - Datfile (3) (2026-11-20 10-38-34)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Handheld - Psion",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Mobile/Psion/Psion/CHD",
+    "target": "Mobile/Psion/Psion/CHD/Handheld - Psion (1).dat"
+   }
+  },
+  {
+   "file": "Handheld - Sharp - Zaurus (2).dat",
+   "kind": "file",
+   "header": {
+    "name": "Handheld - Sharp - Zaurus",
+    "description": "MAME Redump - Handheld - Sharp - Zaurus - Datfile (2) (2026-11-20 10-38-34)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Handheld - Sharp - Zaurus",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Mobile/Sharp/Zaurus/CHD",
+    "target": "Mobile/Sharp/Zaurus/CHD/Handheld - Sharp - Zaurus (2).dat"
+   }
+  },
+  {
+   "file": "Handheld - Symbian (1).dat",
+   "kind": "file",
+   "header": {
+    "name": "Handheld - Symbian",
+    "description": "MAME Redump - Handheld - Symbian - Datfile (3) (2026-11-20 10-38-34)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Handheld - Symbian",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Mobile/Nokia/Symbian/CHD",
+    "target": "Mobile/Nokia/Symbian/CHD/Handheld - Symbian (1).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow (32).dat",
+   "kind": "file",
+   "header": {
+    "name": "Hasbro - VideoNow",
+    "description": "MAME Redump - Hasbro - VideoNow - Datfile (34) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Hasbro - VideoNow",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow/CHD",
+    "target": "Other/Video/Hasbro/VideoNow/CHD/Hasbro - VideoNow (32).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow Color (95).dat",
+   "kind": "file",
+   "header": {
+    "name": "Hasbro - VideoNow Color",
+    "description": "MAME Redump - Hasbro - VideoNow Color - Datfile (101) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Hasbro - VideoNow Color",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow Color/CHD",
+    "target": "Other/Video/Hasbro/VideoNow Color/CHD/Hasbro - VideoNow Color (95).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow Jr. (6).dat",
+   "kind": "file",
+   "header": {
+    "name": "Hasbro - VideoNow Jr.",
+    "description": "MAME Redump - Hasbro - VideoNow Jr. - Datfile (7) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Hasbro - VideoNow Jr.",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow Jr/CHD",
+    "target": "Other/Video/Hasbro/VideoNow Jr/CHD/Hasbro - VideoNow Jr. (6).dat"
+   }
+  },
+  {
+   "file": "Hasbro - VideoNow XP (6).dat",
+   "kind": "file",
+   "header": {
+    "name": "Hasbro - VideoNow XP",
+    "description": "MAME Redump - Hasbro - VideoNow XP - Datfile (6) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Hasbro - VideoNow XP",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Video/Hasbro/VideoNow XP/CHD",
+    "target": "Other/Video/Hasbro/VideoNow XP/CHD/Hasbro - VideoNow XP (6).dat"
+   }
+  },
+  {
+   "file": "Hasbro - iON Educational Gaming System (4).dat",
+   "kind": "file",
+   "header": {
+    "name": "Hasbro - iON Educational Gaming System",
+    "description": "MAME Redump - Hasbro - iON Educational Gaming System - Datfile (4) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Hasbro - iON Educational Gaming System",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Hasbro/iON Educational Gaming System/CHD",
+    "target": "Consoles/Hasbro/iON Educational Gaming System/CHD/Hasbro - iON Educational Gaming System (4).dat"
+   }
+  },
+  {
+   "file": "IBM - PC compatible (53491).dat",
+   "kind": "file",
+   "header": {
+    "name": "IBM - PC compatible",
+    "description": "MAME Redump - IBM - PC compatible - Datfile (62475) (2026-11-27 02-21-29)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "IBM - PC compatible",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/IBM/PC and Compatibles/CHD",
+    "target": "Computer/IBM/PC and Compatibles/CHD/IBM - PC compatible (53491).dat"
+   }
+  },
+  {
+   "file": "Mattel - HyperScan (8).dat",
+   "kind": "file",
+   "header": {
+    "name": "Mattel - HyperScan",
+    "description": "MAME Redump - Mattel - HyperScan - Datfile (8) (2026-11-20 10-38-34)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Mattel - HyperScan",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Mattel/HyperScan/CHD",
+    "target": "Consoles/Mattel/HyperScan/CHD/Mattel - HyperScan (8).dat"
+   }
+  },
+  {
+   "file": "Memorex - Visual Information System (72).dat",
+   "kind": "file",
+   "header": {
+    "name": "Memorex - Visual Information System",
+    "description": "MAME Redump - Memorex - Visual Information System - Datfile (72) (2026-10-23 10-19-01)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Memorex - Visual Information System",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Memorex/Visual Information System/CHD",
+    "target": "Consoles/Memorex/Visual Information System/CHD/Memorex - Visual Information System (72).dat"
+   }
+  },
+  {
+   "file": "NEC - PC Engine CD & TurboGrafx CD (551).dat",
+   "kind": "file",
+   "header": {
+    "name": "NEC - PC Engine CD & TurboGrafx CD",
+    "description": "MAME Redump - NEC - PC Engine CD & TurboGrafx CD - Datfile (551) (2026-11-15 20-44-22)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "NEC - PC Engine CD & TurboGrafx CD",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/NEC/PC Engine CD & TurboGrafx CD/CHD",
+    "target": "Consoles/NEC/PC Engine CD & TurboGrafx CD/CHD/NEC - PC Engine CD & TurboGrafx CD (551).dat"
+   }
+  },
+  {
+   "file": "NEC - PC-88 series (4).dat",
+   "kind": "file",
+   "header": {
+    "name": "NEC - PC-88 series",
+    "description": "MAME Redump - NEC - PC-88 series - Datfile (4) (2026-10-23 10-18-15)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "NEC - PC-88 series",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/NEC/PC-88 series/CHD",
+    "target": "Computer/NEC/PC-88 series/CHD/NEC - PC-88 series (4).dat"
+   }
+  },
+  {
+   "file": "NEC - PC-98 series (143).dat",
+   "kind": "file",
+   "header": {
+    "name": "NEC - PC-98 series",
+    "description": "MAME Redump - NEC - PC-98 series - Datfile (145) (2026-11-26 11-29-39)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "NEC - PC-98 series",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/NEC/PC-98 series/CHD",
+    "target": "Computer/NEC/PC-98 series/CHD/NEC - PC-98 series (143).dat"
+   }
+  },
+  {
+   "file": "NEC - PC-FX & PC-FXGA (79).dat",
+   "kind": "file",
+   "header": {
+    "name": "NEC - PC-FX & PC-FXGA",
+    "description": "MAME Redump - NEC - PC-FX & PC-FXGA - Datfile (79) (2026-10-23 10-18-16)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "NEC - PC-FX & PC-FXGA",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/NEC/PC-FX & PC-FXGA/CHD",
+    "target": "Consoles/NEC/PC-FX & PC-FXGA/CHD/NEC - PC-FX & PC-FXGA (79).dat"
+   }
+  },
+  {
+   "file": "Philips - CD-i (2436).dat",
+   "kind": "file",
+   "header": {
+    "name": "Philips - CD-i",
+    "description": "MAME Redump - Philips - CD-i - Datfile (2445) (2026-11-29 22-10-23)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Philips - CD-i",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Philips/CD-i/CHD",
+    "target": "Consoles/Philips/CD-i/CHD/Philips - CD-i (2436).dat"
+   }
+  },
+  {
+   "file": "Photo CD (250).dat",
+   "kind": "file",
+   "header": {
+    "name": "Photo CD",
+    "description": "MAME Redump - Photo CD - Datfile (322) (2026-11-26 01-29-34)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Photo CD",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Video/Photo CD/CHD",
+    "target": "Other/Video/Photo CD/CHD/Photo CD (250).dat"
+   }
+  },
+  {
+   "file": "SNK - Neo Geo CD (113).dat",
+   "kind": "file",
+   "header": {
+    "name": "SNK - Neo Geo CD",
+    "description": "MAME Redump - SNK - Neo Geo CD - Datfile (113) (2026-11-16 07-03-53)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "SNK - Neo Geo CD",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/SNK/Neo Geo CD/CHD",
+    "target": "Consoles/SNK/Neo Geo CD/CHD/SNK - Neo Geo CD (113).dat"
+   }
+  },
+  {
+   "file": "Sega - Dreamcast (1517).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sega - Dreamcast",
+    "description": "MAME Redump - Sega - Dreamcast - Datfile (1521) (2026-11-27 00-51-22)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sega - Dreamcast",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sega/Dreamcast/CHD",
+    "target": "Consoles/Sega/Dreamcast/CHD/Sega - Dreamcast (1517).dat"
+   }
+  },
+  {
+   "file": "Sega - Mega CD & Sega CD (549).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sega - Mega CD & Sega CD",
+    "description": "MAME Redump - Sega - Mega CD & Sega CD - Datfile (549) (2026-11-23 03-50-36)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sega - Mega CD & Sega CD",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sega/Mega CD & Sega CD/CHD",
+    "target": "Consoles/Sega/Mega CD & Sega CD/CHD/Sega - Mega CD & Sega CD (549).dat"
+   }
+  },
+  {
+   "file": "Sega - Prologue 21 Multimedia Karaoke System (30).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sega - Prologue 21 Multimedia Karaoke System",
+    "description": "MAME Redump - Sega - Prologue 21 Multimedia Karaoke System - Datfile (30) (2026-10-23 10-18-56)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sega - Prologue 21 Multimedia Karaoke System",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Video/Sega/Prologue 21 Multimedia Karaoke System/CHD",
+    "target": "Other/Video/Sega/Prologue 21 Multimedia Karaoke System/CHD/Sega - Prologue 21 Multimedia Karaoke System (30).dat"
+   }
+  },
+  {
+   "file": "Sega - Saturn (2452).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sega - Saturn",
+    "description": "MAME Redump - Sega - Saturn - Datfile (2464) (2026-11-25 13-19-10)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sega - Saturn",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sega/Saturn/CHD",
+    "target": "Consoles/Sega/Saturn/CHD/Sega - Saturn (2452).dat"
+   }
+  },
+  {
+   "file": "Sharp - X68000 (30).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sharp - X68000",
+    "description": "MAME Redump - Sharp - X68000 - Datfile (32) (2026-11-01 15-59-29)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sharp - X68000",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Computer/Sharp/X68000/CHD",
+    "target": "Computer/Sharp/X68000/CHD/Sharp - X68000 (30).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation (10975).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sony - PlayStation",
+    "description": "MAME Redump - Sony - PlayStation - Datfile (10986) (2026-11-27 02-31-22)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sony - PlayStation",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sony/PlayStation/CHD",
+    "target": "Consoles/Sony/PlayStation/CHD/Sony - PlayStation (10975).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 2 (11841).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sony - PlayStation 2",
+    "description": "MAME Redump - Sony - PlayStation 2 - Datfile (11846) (2026-11-27 02-21-54)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sony - PlayStation 2",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 2/CHD",
+    "target": "Consoles/Sony/PlayStation 2/CHD/Sony - PlayStation 2 (11841).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation 3 (Decrypted) (298).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sony - PlayStation 3 (Decrypted)",
+    "description": "MAME Redump - Sony - PlayStation 3 (Decrypted) (4481) (2026-03-16 18-37-17)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sony - PlayStation 3 (Decrypted)",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sony/PlayStation 3/CHD/Decrypted",
+    "target": "Consoles/Sony/PlayStation 3/CHD/Decrypted/Sony - PlayStation 3 (Decrypted) (298).dat"
+   }
+  },
+  {
+   "file": "Sony - PlayStation Portable (3539).dat",
+   "kind": "file",
+   "header": {
+    "name": "Sony - PlayStation Portable",
+    "description": "MAME Redump - Sony - PlayStation Portable - Datfile (3546) (2026-11-19 19-48-35)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Sony - PlayStation Portable",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/Sony/PlayStation Portable/CHD",
+    "target": "Consoles/Sony/PlayStation Portable/CHD/Sony - PlayStation Portable (3539).dat"
+   }
+  },
+  {
+   "file": "Tomy - Kiss-Site (30).dat",
+   "kind": "file",
+   "header": {
+    "name": "Tomy - Kiss-Site",
+    "description": "MAME Redump - Tomy - Kiss-Site - Datfile (30) (2026-10-23 10-16-51)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "Tomy - Kiss-Site",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Other/Video/Tomy/Kiss-Site/CHD",
+    "target": "Other/Video/Tomy/Kiss-Site/CHD/Tomy - Kiss-Site (30).dat"
+   }
+  },
+  {
+   "file": "VM Labs - NUON (9).dat",
+   "kind": "file",
+   "header": {
+    "name": "VM Labs - Nuon",
+    "description": "MAME Redump - VM Labs - Nuon - Datfile (11) (2026-10-23 10-16-55)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "VM Labs - Nuon",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/VM Labs/Nuon/CHD",
+    "target": "Consoles/VM Labs/Nuon/CHD/VM Labs - NUON (9).dat"
+   }
+  },
+  {
+   "file": "VTech - V.Flash & V.Smile Pro (51).dat",
+   "kind": "file",
+   "header": {
+    "name": "VTech - V.Flash & V.Smile Pro",
+    "description": "MAME Redump - VTech - V.Flash & V.Smile Pro - Datfile (51) (2026-11-12 14-12-35)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "VTech - V.Flash & V.Smile Pro",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/VTech/V.Flash & V.Smile Pro/CHD",
+    "target": "Consoles/VTech/V.Flash & V.Smile Pro/CHD/VTech - V.Flash & V.Smile Pro (51).dat"
+   }
+  },
+  {
+   "file": "ZAPiT Games - Game Wave Family Entertainment System (17).dat",
+   "kind": "file",
+   "header": {
+    "name": "ZAPiT Games - Game Wave Family Entertainment System",
+    "description": "MAME Redump - ZAPiT Games - Game Wave Family Entertainment System - Datfile (17) (2026-10-30 13-28-06)",
+    "version": "0.290",
+    "date": "2026-11-29",
+    "author": "MAME Redump",
+    "url": "https://github.com/MetalSlug/MAMERedump"
+   },
+   "name": "ZAPiT Games - Game Wave Family Entertainment System",
+   "seed": "mameredump",
+   "expected": {
+    "path": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/CHD",
+    "target": "Consoles/ZAPiT Games/Game Wave Family Entertainment System/CHD/ZAPiT Games - Game Wave Family Entertainment System (17).dat"
+   }
+  }
+ ]
+}

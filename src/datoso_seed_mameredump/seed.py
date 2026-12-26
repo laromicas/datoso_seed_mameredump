@@ -89,7 +89,7 @@ def sources(settings: SeedSettings) -> tuple[Source, ...]:
 
 
 # the DATs of its folders MAME and Tosec have no count and date in the description
-OF_REDUMP = ({'key': 'url', 'operator': 'eq', 'value': REPOSITORY},
+OF_REDUMP = ({'key': 'author', 'operator': 'eq', 'value': 'MAME Redump'},
              {'key': 'description', 'operator': 're', 'value': r'\(\d+\) \(\d{4}-\d{2}-\d{2} '})
 
 SEED = SeedDefinition(

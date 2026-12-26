@@ -73,5 +73,5 @@ def test_the_import_finds_the_set():
         for dat in data['dats']:
             found = next((rule['source'] for rule in rules if matches(rule, dat['header'])), None)
             assert (dat['file'], found) == (dat['file'], data['source'])
-    others = {'url': 'https://github.com/MetalSlug/MAMERedump', 'name': 'psx', 'description': 'MAME Redump - psx'}
+    others = {'author': 'MAME Redump', 'name': 'psx', 'description': 'MAME Redump - psx'}
     assert not any(matches(rule, others) for rule in rules)

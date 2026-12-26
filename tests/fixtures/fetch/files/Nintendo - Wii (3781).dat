@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!DOCTYPE datafile PUBLIC "-//Logiqx//DTD ROM Management Datafile//EN" "http://www.logiqx.com/Dats/datafile.dtd">
+<datafile>
+	<header>
+		<name>Nintendo - Wii</name>
+		<description>MAME Redump - Nintendo - Wii - Datfile (3782) (2026-11-26 08-59-10)</description>
+		<version>0.290</version>
+		<date>2026-11-29</date>
+		<author>MAME Redump</author>
+		<url>https://github.com/MetalSlug/MAMERedump</url>
+	</header>
+	<game name="$1,000,000 Pyramid, The (USA)" id="48459">
+		<category>Games</category>
+		<description>$1,000,000 Pyramid, The (USA)</description>
+		<rom name="$1,000,000 Pyramid, The (USA).rvz" size="310777768" crc="637b9f9f" sha1="6fe42cd71df5725167a40b27ff2beb31d73de4b4" />
+	</game>
+	<game name="007 - Nagusame no Houshuu (Japan)" id="46239">
+		<category>Games</category>
+		<description>007: Nagusame no Houshuu (Japan)</description>
+		<rom name="007 - Nagusame no Houshuu (Japan).rvz" size="2180974104" crc="c02df9fa" sha1="eee58f45a68b0393ede69aae8ad412fb95571183" />
+	</game>
+</datafile>

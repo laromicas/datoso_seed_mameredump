@@ -1,0 +1,31 @@
+{
+ "seed": "mameredump",
+ "captured": "2026-12-25",
+ "notes": "Three DATs, cut to two games each.",
+ "responses": [
+  {
+   "url": "https://api.github.com/repos/MetalSlug/MAMERedump/contents/MAME%20Redump",
+   "status": 200,
+   "headers": {},
+   "body": "files/listing.json"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/MetalSlug/MAMERedump/main/MAME%20Redump/Nintendo%20-%20GameCube%20%282022%29.dat",
+   "status": 200,
+   "headers": {},
+   "body": "files/Nintendo - GameCube (2022).dat"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/MetalSlug/MAMERedump/main/MAME%20Redump/Nintendo%20-%20Wii%20%283781%29.dat",
+   "status": 200,
+   "headers": {},
+   "body": "files/Nintendo - Wii (3781).dat"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/MetalSlug/MAMERedump/main/MAME%20Redump/Sega%20-%20Dreamcast%20%281517%29.dat",
+   "status": 200,
+   "headers": {},
+   "body": "files/Sega - Dreamcast (1517).dat"
+  }
+ ]
+}

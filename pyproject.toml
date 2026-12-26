@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name        = "datoso_seed_mameredump"
-description = "Python command line tool to download and organize your Rom Dat files."
+description = "Datoso seed: MAME Redump DATs (NKit RVZ for GameCube and Wii, CHD for the other discs)."
 readme      = "README.md"
 requires-python = ">=3.11"
 license     = {text = "MIT License"}
@@ -22,9 +22,12 @@ classifiers = [
     'Topic :: System :: Emulators',
 ]
 dependencies = [
-    "datoso>=2.0.0b1",
+    "datoso>=2.0.0b8,<3",
 ]
 dynamic = ["version"]
+
+[project.entry-points."datoso.seeds"]
+mameredump = "datoso_seed_mameredump.seed:SEED"
 
 [project.urls]
 "Source Code"       = "https://github.com/laromicas/datoso_seed_mameredump"
@@ -38,4 +41,4 @@ include-package-data = true
 version = {attr = "datoso_seed_mameredump.__version__"}
 
 [tool.datoso-dev]
-skip = true  # work in progress, exclude from releases
+skip = true  # not released yet

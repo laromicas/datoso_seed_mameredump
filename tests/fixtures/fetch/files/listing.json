@@ -1,0 +1,22 @@
+[
+ {
+  "name": "Nintendo - GameCube (2022).dat",
+  "type": "file",
+  "download_url": "https://raw.githubusercontent.com/MetalSlug/MAMERedump/main/MAME%20Redump/Nintendo%20-%20GameCube%20%282022%29.dat"
+ },
+ {
+  "name": "Nintendo - Wii (3781).dat",
+  "type": "file",
+  "download_url": "https://raw.githubusercontent.com/MetalSlug/MAMERedump/main/MAME%20Redump/Nintendo%20-%20Wii%20%283781%29.dat"
+ },
+ {
+  "name": "Sega - Dreamcast (1517).dat",
+  "type": "file",
+  "download_url": "https://raw.githubusercontent.com/MetalSlug/MAMERedump/main/MAME%20Redump/Sega%20-%20Dreamcast%20%281517%29.dat"
+ },
+ {
+  "name": "Missing",
+  "type": "dir",
+  "download_url": null
+ }
+]

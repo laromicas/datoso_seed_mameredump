@@ -6,8 +6,6 @@
 them into a [ROMVault](https://www.romvault.com/)-compatible DatRoot.
 This seed adds the [MAME Redump](https://github.com/MetalSlug/MAMERedump) DATs.
 
-> **Beta:** not on PyPI yet.
-
 ## What it fetches
 
 The DATs in the folder `MAME Redump` of the repository. Pick the sets with `-do/--download` (config
@@ -23,10 +21,10 @@ The folders `MAME`, `Tosec`, `Missing` and `Parent Clone` of the repository are 
 
 ## Installation
 
-Requires Python 3.11+ and datoso 2.0.0b8 or newer. Install it from a local clone:
+Requires Python 3.11+ and datoso 2.0.0b8 or newer. Use pip (a virtual environment is recommended):
 
 ```bash
-pip install -e ./datoso_seed_mameredump
+pip install datoso-seed-mameredump
 ```
 
 ## Usage
